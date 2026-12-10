@@ -3,5 +3,10 @@ site_description: Technical writing and business analysis portfolio
 site_url: https://benmason-blip.github.io/
 theme:
   name: material
+  features:
+    - navigation.tabs
 nav:
   - Home: index.md
+  - Business Analysis: business-analysis/index.md
+  - Technical Writing: technical-writing/index.md
+  - About: about.md
