@@ -1,0 +1,7 @@
+site_name: Benjamin Mason
+site_description: Technical writing and business analysis portfolio
+site_url: https://benmason-blip.github.io/
+theme:
+  name: material
+nav:
+  - Home: index.md
