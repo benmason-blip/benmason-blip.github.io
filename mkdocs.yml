@@ -7,6 +7,8 @@ theme:
     - navigation.tabs
 nav:
   - Home: index.md
-  - Business Analysis: business-analysis/index.md
+  - Business Analysis:
+      - Overview: business-analysis/index.md
+      - HouseBuddy case study: business-analysis/housebuddy-case-study.md
   - Technical Writing: technical-writing/index.md
   - About: about.md
