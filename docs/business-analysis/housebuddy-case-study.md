@@ -117,6 +117,9 @@ R = Responsible (does the work), A = Accountable (has the final say), C = Consul
 
 ## User stories
 
+
+![Jira timeline for the KBT space showing five epics: Discovery and stakeholders, Process mapping, Requirements, User stories, and UAT. The User stories epic is expanded to show six stories, KBT-11 to KBT-16.](housebuddy-jira-user-stories.png)
+
 ### US-01: New lender filters for how-to articles (REQ-03)
 
 As a new lender, I want to filter for how-to articles on the Market Trends Report so that I can learn how to search by ZIP codes I work in to research the pricing trends for homes being sold.
